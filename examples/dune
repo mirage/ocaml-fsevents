@@ -8,4 +8,5 @@
  (name runtest)
  (enabled_if
   (= %{system} macosx))
+ (package fsevents-lwt)
  (deps print_events.exe))
